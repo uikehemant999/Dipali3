@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>15 अगस्त - स्वतंत्रता दिवस की हार्दिक शुभकामनाएं</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at center, #fdfdfd 0%, #f3f3f3 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    padding: 20px;
+  }
+
+  .card {
+    position: relative;
+    width: 100%;
+    max-width: 560px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.12);
+    padding: 40px 30px 35px;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  /* faint background chakra */
+  .card::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 420px;
+    height: 420px;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle, rgba(6,45,110,0.05) 0%, rgba(6,45,110,0.02) 60%, transparent 70%);
+    border-radius: 50%;
+    z-index: 0;
+  }
+
+  .content { position: relative; z-index: 1; }
+
+  .flag-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+
+  .flag {
+    width: 70px;
+    height: 46px;
+    position: relative;
+    transform: skewX(-6deg);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+    border-radius: 2px;
+    overflow: hidden;
+  }
+  .flag .stripe { height: 33.33%; width: 100%; }
+  .saffron { background: #FF9933; }
+  .white   { background: #FFFFFF; display:flex; align-items:center; justify-content:center; }
+  .green   { background: #138808; }
+  .chakra-mini {
+    width: 12px; height: 12px; border-radius: 50%;
+    border: 1.5px solid #000080;
+    position: relative;
+  }
+  .chakra-mini::before {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    border-radius: 50%;
+    background:
+      repeating-conic-gradient(#000080 0deg 15deg, transparent 15deg 30deg);
+  }
+
+  .number {
+    font-size: 96px;
+    font-weight: 900;
+    color: #0d2c5b;
+    line-height: 0.9;
+    letter-spacing: -4px;
+    position: relative;
+    display: inline-block;
+  }
+
+  .chakra-big {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 3px solid #0d2c5b;
+    display: inline-block;
+    position: relative;
+    vertical-align: middle;
+    margin: 0 4px;
+    background: #fff;
+  }
+  .chakra-big::before {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border-radius: 50%;
+    background: repeating-conic-gradient(#0d2c5b 0deg 15deg, transparent 15deg 30deg);
+  }
+  .chakra-big::after {
+    content: "";
+    position: absolute;
+    inset: 18px;
+    border-radius: 50%;
+    background: #0d2c5b;
+  }
+
+  .august {
+    font-size: 48px;
+    font-weight: 900;
+    color: #0d2c5b;
+    letter-spacing: 4px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+  }
+
+  .hindi-title {
+    font-size: 34px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #FF9933, #138808);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin-bottom: 6px;
+  }
+
+  .subtitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0d2c5b;
+    margin-bottom: 22px;
+  }
+
+  .couplet {
+    font-size: 16px;
+    color: #333;
+    line-height: 1.8;
+    font-weight: 500;
+  }
+
+  .divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #FF9933, #ffffff, #138808);
+    margin: 18px auto;
+    border-radius: 3px;
+  }
+
+  @media (max-width: 480px) {
+    .number { font-size: 72px; }
+    .chakra-big { width: 34px; height: 34px; }
+    .august { font-size: 34px; }
+    .hindi-title { font-size: 26px; }
+    .subtitle { font-size: 16px; }
+    .couplet { font-size: 14px; }
+  }
+</style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="content">
+
+      <div class="flag-row">
+        <div class="flag">
+          <div class="stripe saffron"></div>
+          <div class="stripe white"><div class="chakra-mini"></div></div>
+          <div class="stripe green"></div>
+        </div>
+      </div>
+
+      <div class="number">1<span class="chakra-big"></span>5</div>
+
+      <div class="august">AUGUST</div>
+
+      <div class="hindi-title">स्वतंत्रता दिवस</div>
+      <div class="subtitle">की हार्दिक शुभकामनाएं</div>
+
+      <div class="divider"></div>
+
+      <p class="couplet">
+        लड़े वो वीर जवानों की तरह, ठंडा खून फौलाद हुआ,<br>
+        मरते मरते भी मार गिराए, तभी तो देश आज़ाद हुआ।
+      </p>
+
+    </div>
+  </div>
+
+</body>
+</html>
